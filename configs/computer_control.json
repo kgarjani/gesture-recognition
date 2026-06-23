@@ -1,0 +1,500 @@
+{
+  "enabled": false,
+  "require_armed": true,
+  "armed": false,
+  "global_cooldown_seconds": 0.2,
+
+  "modes": {
+    "stable_frames": 5,
+    "release_grace_seconds": 0.2
+  },
+
+  "gesture_state": {
+    "drag_hold_seconds": 0.4,
+    "pointer_pause_hold_seconds": 1.5,
+    "emergency_hold_seconds": 3.0,
+    "destructive_hold_seconds": 1.5
+  },
+
+  "pointer": {
+    "enabled": true,
+    "movement_gesture": "pointing_index",
+    "min_confidence": 0.65,
+    "smoothing_alpha": 0.25,
+    "dead_zone_pixels": 3.0,
+    "camera_margin_x": 0.05,
+    "camera_margin_y": 0.05,
+    "invert_x": false,
+    "invert_y": false,
+    "max_updates_per_second": 20.0,
+    "screen_size_cache_seconds": 2.0
+  },
+
+  "pointer_actions": {
+    "left_click": {
+      "type": "click",
+      "button": "left",
+      "description": "Left click"
+    },
+    "drag_start": {
+      "type": "mouse_down",
+      "button": "left",
+      "description": "Start dragging"
+    },
+    "drag_end": {
+      "type": "mouse_up",
+      "button": "left",
+      "description": "Stop dragging"
+    }
+  },
+
+  "bindings": {
+    "open_palm_swipe_left": {
+      "type": "hotkey",
+      "keys": ["alt", "left"],
+      "description": "Browser back",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.6
+    },
+
+    "open_palm_swipe_right": {
+      "type": "hotkey",
+      "keys": ["alt", "right"],
+      "description": "Browser forward",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.6
+    },
+
+    "open_palm_swipe_up": {
+      "type": "scroll",
+      "amount": 5,
+      "description": "Scroll up",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.35
+    },
+
+    "open_palm_swipe_down": {
+      "type": "scroll",
+      "amount": -5,
+      "description": "Scroll down",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.35
+    },
+
+    "fist_swipe_left": {
+      "type": "key",
+      "key": "prevtrack",
+      "description": "Previous media track",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.7
+    },
+
+    "fist_swipe_right": {
+      "type": "key",
+      "key": "nexttrack",
+      "description": "Next media track",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.7
+    },
+
+    "fist_swipe_up": {
+      "type": "key",
+      "key": "volumeup",
+      "description": "Volume up",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.25
+    },
+
+    "fist_swipe_down": {
+      "type": "key",
+      "key": "volumedown",
+      "description": "Volume down",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.25
+    },
+
+    "two_finger_swipe_left": {
+      "type": "hotkey",
+      "keys": ["ctrl", "shift", "tab"],
+      "description": "Previous browser tab",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.7
+    },
+
+    "two_finger_swipe_right": {
+      "type": "hotkey",
+      "keys": ["ctrl", "tab"],
+      "description": "Next browser tab",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.7
+    },
+
+    "two_finger_swipe_up": {
+      "type": "key",
+      "key": "pageup",
+      "description": "Page up",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.5
+    },
+
+    "two_finger_swipe_down": {
+      "type": "key",
+      "key": "pagedown",
+      "description": "Page down",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.5
+    },
+
+    "three_finger_swipe_left": {
+      "type": "hotkey",
+      "keys": ["win", "ctrl", "left"],
+      "description": "Previous virtual desktop",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.9
+    },
+
+    "three_finger_swipe_right": {
+      "type": "hotkey",
+      "keys": ["win", "ctrl", "right"],
+      "description": "Next virtual desktop",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.9
+    },
+
+    "three_finger_swipe_up": {
+      "type": "hotkey",
+      "keys": ["win", "tab"],
+      "description": "Open Task View",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.9
+    },
+
+    "three_finger_swipe_down": {
+      "type": "hotkey",
+      "keys": ["win", "d"],
+      "description": "Show desktop",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.9
+    },
+
+    "open_palm_rotate_clockwise": {
+      "type": "hotkey",
+      "keys": ["ctrl", "+"],
+      "description": "Zoom in",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.5
+    },
+
+    "open_palm_rotate_counterclockwise": {
+      "type": "hotkey",
+      "keys": ["ctrl", "-"],
+      "description": "Zoom out",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.5
+    },
+
+    "thumbs_up": {
+      "type": "key",
+      "key": "enter",
+      "description": "Confirm / Enter",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.8
+    },
+
+    "thumbs_down": {
+      "type": "click",
+      "button": "right",
+      "description": "Right click",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 0.7
+    },
+
+    "middle_pinch": {
+      "type": "click",
+      "button": "middle",
+      "description": "Middle click",
+      "min_confidence": 0.65,
+      "cooldown_seconds": 0.6
+    },
+
+    "horns": {
+      "type": "key",
+      "key": "volumemute",
+      "description": "Mute / unmute audio",
+      "min_confidence": 0.7,
+      "cooldown_seconds": 1.0
+    },
+
+    "l_shape": {
+      "type": "hotkey",
+      "keys": ["win", "shift", "s"],
+      "description": "Open screenshot tool",
+      "min_confidence": 0.75,
+      "cooldown_seconds": 1.2
+    }
+  },
+
+  "mode_bindings": {
+    "window": {
+      "swipe_left": {
+        "type": "hotkey",
+        "keys": ["win", "left"],
+        "description": "Snap window left",
+        "cooldown_seconds": 0.6
+      },
+
+      "swipe_right": {
+        "type": "hotkey",
+        "keys": ["win", "right"],
+        "description": "Snap window right",
+        "cooldown_seconds": 0.6
+      },
+
+      "swipe_up": {
+        "type": "hotkey",
+        "keys": ["win", "up"],
+        "description": "Maximize window",
+        "cooldown_seconds": 0.6
+      },
+
+      "swipe_down": {
+        "type": "hotkey",
+        "keys": ["win", "down"],
+        "description": "Minimize or restore window",
+        "cooldown_seconds": 0.6
+      },
+
+      "pinch": {
+        "type": "hotkey",
+        "keys": ["alt", "tab"],
+        "description": "Switch active window",
+        "cooldown_seconds": 0.7
+      },
+
+      "fist_hold": {
+        "type": "hotkey",
+        "keys": ["alt", "f4"],
+        "description": "Close active window",
+        "cooldown_seconds": 1.5
+      }
+    },
+
+    "media": {
+      "pinch": {
+        "type": "key",
+        "key": "playpause",
+        "description": "Play / pause media",
+        "cooldown_seconds": 0.7
+      },
+
+      "swipe_left": {
+        "type": "key",
+        "key": "left",
+        "description": "Seek backward",
+        "cooldown_seconds": 0.35
+      },
+
+      "swipe_right": {
+        "type": "key",
+        "key": "right",
+        "description": "Seek forward",
+        "cooldown_seconds": 0.35
+      },
+
+      "swipe_up": {
+        "type": "key",
+        "key": "volumeup",
+        "description": "Volume up",
+        "cooldown_seconds": 0.25
+      },
+
+      "swipe_down": {
+        "type": "key",
+        "key": "volumedown",
+        "description": "Volume down",
+        "cooldown_seconds": 0.25
+      },
+
+      "thumbs_up": {
+        "type": "key",
+        "key": "nexttrack",
+        "description": "Next media track",
+        "cooldown_seconds": 0.8
+      },
+
+      "thumbs_down": {
+        "type": "key",
+        "key": "prevtrack",
+        "description": "Previous media track",
+        "cooldown_seconds": 0.8
+      }
+    },
+
+    "editing": {
+      "swipe_left": {
+        "type": "hotkey",
+        "keys": ["ctrl", "z"],
+        "description": "Undo",
+        "cooldown_seconds": 0.5
+      },
+
+      "swipe_right": {
+        "type": "hotkey",
+        "keys": ["ctrl", "y"],
+        "description": "Redo",
+        "cooldown_seconds": 0.5
+      },
+
+      "swipe_up": {
+        "type": "hotkey",
+        "keys": ["ctrl", "c"],
+        "description": "Copy",
+        "cooldown_seconds": 0.5
+      },
+
+      "swipe_down": {
+        "type": "hotkey",
+        "keys": ["ctrl", "v"],
+        "description": "Paste",
+        "cooldown_seconds": 0.5
+      },
+
+      "pinch": {
+        "type": "hotkey",
+        "keys": ["ctrl", "a"],
+        "description": "Select all",
+        "cooldown_seconds": 0.7
+      },
+
+      "thumbs_down": {
+        "type": "hotkey",
+        "keys": ["ctrl", "x"],
+        "description": "Cut",
+        "cooldown_seconds": 0.7
+      },
+
+      "open_palm_hold": {
+        "type": "key",
+        "key": "esc",
+        "description": "Cancel / Escape",
+        "cooldown_seconds": 0.8
+      }
+    },
+
+    "system": {
+      "swipe_left": {
+        "type": "hotkey",
+        "keys": ["win", "ctrl", "left"],
+        "description": "Previous virtual desktop",
+        "cooldown_seconds": 0.9
+      },
+
+      "swipe_right": {
+        "type": "hotkey",
+        "keys": ["win", "ctrl", "right"],
+        "description": "Next virtual desktop",
+        "cooldown_seconds": 0.9
+      },
+
+      "swipe_up": {
+        "type": "hotkey",
+        "keys": ["win", "tab"],
+        "description": "Open Task View",
+        "cooldown_seconds": 0.9
+      },
+
+      "swipe_down": {
+        "type": "hotkey",
+        "keys": ["win", "d"],
+        "description": "Show desktop",
+        "cooldown_seconds": 0.9
+      },
+
+      "pinch": {
+        "type": "hotkey",
+        "keys": ["win", "shift", "s"],
+        "description": "Open screenshot tool",
+        "cooldown_seconds": 1.2
+      },
+
+      "thumbs_up": {
+        "type": "command",
+        "command": ["osk.exe"],
+        "description": "Open on-screen keyboard",
+        "cooldown_seconds": 1.5
+      },
+
+      "fist_hold": {
+        "type": "hotkey",
+        "keys": ["win", "l"],
+        "description": "Lock computer",
+        "cooldown_seconds": 2.0
+      }
+    }
+  },
+
+  "bimanual_bindings": {
+    "two_hand_spread": {
+      "type": "hotkey",
+      "keys": ["ctrl", "+"],
+      "description": "Two-hand zoom in",
+      "cooldown_seconds": 0.5
+    },
+
+    "two_hand_pinch": {
+      "type": "hotkey",
+      "keys": ["ctrl", "-"],
+      "description": "Two-hand zoom out",
+      "cooldown_seconds": 0.5
+    },
+
+    "two_hand_swipe_up": {
+      "type": "key",
+      "key": "pageup",
+      "description": "Fast page up",
+      "cooldown_seconds": 0.6
+    },
+
+    "two_hand_swipe_down": {
+      "type": "key",
+      "key": "pagedown",
+      "description": "Fast page down",
+      "cooldown_seconds": 0.6
+    },
+
+    "two_fist_spread": {
+      "type": "hotkey",
+      "keys": ["win", "up"],
+      "description": "Maximize active window",
+      "cooldown_seconds": 0.8
+    },
+
+    "two_fist_compress": {
+      "type": "hotkey",
+      "keys": ["win", "down"],
+      "description": "Restore or minimize active window",
+      "cooldown_seconds": 0.8
+    },
+
+    "two_hand_rotate_clockwise": {
+      "type": "hscroll",
+      "amount": 5,
+      "description": "Horizontal scroll right",
+      "cooldown_seconds": 0.4
+    },
+
+    "two_hand_rotate_counterclockwise": {
+      "type": "hscroll",
+      "amount": -5,
+      "description": "Horizontal scroll left",
+      "cooldown_seconds": 0.4
+    },
+
+    "frame_gesture": {
+      "type": "hotkey",
+      "keys": ["win", "shift", "s"],
+      "description": "Open screenshot tool",
+      "cooldown_seconds": 1.2
+    }
+  }
+}
