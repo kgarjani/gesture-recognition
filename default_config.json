@@ -1,0 +1,119 @@
+{
+  "bimanual": {
+    "history_frames": 12,
+    "min_frames": 5,
+    "pose_agreement": 0.7,
+    "cooldown_frames": 15,
+    "spread_min_ratio": 0.8,
+    "fist_spread_min_ratio": 0.75,
+    "vertical_swipe_min_ratio": 0.8,
+    "max_orthogonal_ratio": 0.55,
+    "rotation_min_degrees": 35.0,
+    "rotation_max_spread_ratio": 0.5,
+    "emergency_hold_seconds": 1.5,
+    "frame_hold_seconds": 0.8
+  },
+  "camera": {
+    "device_index": 0,
+    "width": 640,
+    "height": 480,
+    "fps": 30,
+    "mirror": true
+  },
+  "hand_tracker": {
+    "max_num_hands": 2,
+    "min_detection_confidence": 0.7,
+    "min_tracking_confidence": 0.6,
+    "model_complexity": 1
+  },
+  "gesture": {
+    "finger_extended_angle_threshold": 160.0,
+    "finger_curled_angle_threshold": 100.0,
+    "thumb_extended_ratio": 0.6,
+    "pinch_distance_ratio": 0.18,
+    "swipe_window_frames": 10,
+    "swipe_min_displacement_ratio": 0.35,
+    "swipe_max_vertical_ratio": 0.5,
+    "min_gesture_confidence": 0.5,
+    "motion_window_frames": 12,
+    "motion_min_frames": 5,
+    "motion_pose_agreement": 0.65,
+    "motion_cooldown_frames": 10,
+    "motion_max_orthogonal_ratio": 0.55,
+    "side_swipe_min_displacement_ratio": 0.9,
+    "vertical_swipe_min_displacement_ratio": 0.9,
+    "rotation_min_degrees": 55.0,
+    "rotation_max_translation_ratio": 1.0,
+    "middle_pinch_distance_ratio": 0.18
+  },
+  "smoother": {
+    "window_size": 5,
+    "min_agreement": 0.5,
+    "debounce_frames": 3
+  },
+  "overlay": {
+    "show_landmarks": true,
+    "show_gesture_label": true,
+    "show_confidence": true,
+    "show_fps": true,
+    "show_recent_motion": true,
+    "font_scale": 0.7,
+    "label_color": [
+      0,
+      255,
+      0
+    ],
+    "landmark_color": [
+      0,
+      200,
+      255
+    ],
+    "connection_color": [
+      200,
+      200,
+      200
+    ],
+    "fps_color": [
+      255,
+      255,
+      0
+    ],
+    "recent_motion_color": [
+      0,
+      255,
+      255
+    ],
+    "show_computer_control_status": true,
+    "control_status_color": [
+      255,
+      180,
+      0
+    ],
+    "last_action_color": [
+      0,
+      200,
+      255
+    ],
+    "pointer_status_color": [
+      255,
+      120,
+      255
+    ],
+    "mode_status_color": [
+      120,
+      255,
+      120
+    ],
+    "bimanual_status_color": [
+      255,
+      120,
+      120
+    ]
+  },
+  "logging": {
+    "enabled": true,
+    "log_file": "gesture_log.jsonl",
+    "log_events": true,
+    "log_fps": false
+  }
+}
